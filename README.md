@@ -290,7 +290,6 @@ Attribution: This project utilizes the MIT-BIH Arrhythmia Database provided by P
 ## Author
 
 **Khushi Soni**
-- GitHub: https://github.com/Khushisoni702
 
 ---
 
